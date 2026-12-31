@@ -1,0 +1,10 @@
+# Build output
+Debug/
+Release/
+
+# Debug configurations contain local paths
+*.launch
+.settings/language.settings.xml
+
+# Files set aside during cleanup
+_to_delete/
